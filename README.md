@@ -1,6 +1,6 @@
 # Ledgerline — review-first accounting agent
 
-Version 0.2 is a runnable **synthetic-only** workbench for a New York accounting practice: three fictional clients, document evidence, client-scoped categorization, conservative bank matching, balanced draft journals, a review desk, and confirmed idempotent **local mock** exports. No real bank connections, tax advice, filings, messages, spending, live ledger posting, or hosted deployment.
+This is a runnable **synthetic-only** workbench for a New York accounting practice: three fictional clients, document evidence, client-scoped categorization, conservative bank matching, balanced draft journals, a review desk, and confirmed idempotent **local mock** exports. No real bank connections, tax advice, filings, messages, spending, live ledger posting, or hosted deployment.
 
 ## Start locally (Python 3.12 recommended)
 
