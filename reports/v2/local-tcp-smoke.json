@@ -1,0 +1,6 @@
+{
+  "status": "ok",
+  "synthetic_only": true,
+  "database": "sqlite_local_not_rls",
+  "posting": "disabled"
+}
